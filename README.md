@@ -9,7 +9,7 @@ A responsive personal portfolio starter with a rotating 3D-style particle globe.
 ## Personalise before publishing
 - Update the About section to match your own introduction.
 - Replace the sample project descriptions with your actual project details.
-- Change `your-email@example.com` in `index.html` to your email address.
+- Change `sridharshan1109@gmail.com` in `index.html` to your email address.
 - GitHub profile: https://github.com/sridharshan-dev11
 - Update the skills list as you gain experience.
 
